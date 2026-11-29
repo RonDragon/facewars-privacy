@@ -21,85 +21,140 @@
 <main>
 <section class="card">
 <h1>FACE WARS — Privacy Policy</h1>
-<p class="muted">Last updated: 10 November 2026 · App: FACE WARS (com.facewars.game) · Developer: RonDragon</p>
+<p class="muted">Last updated: 29 November 2026 · App: FACE WARS (com.facewars.game) · Developer: RonDragon</p>
 
 <h2>The short version</h2>
-<p>Your face photo stays on your phone. We do not run servers for this game, we do not collect personal data, we do not
-use analytics or advertising SDKs, and we never sell or share data.</p>
+<p>Your face photo stays on your phone unless you choose to share it. Face sharing in multiplayer is off by default. Online
+rooms pass through our relay server, which delivers messages between the players' phones and does not save or log their
+contents. There are no accounts, no analytics and no ads, and we never sell your data.</p>
 
 <h2>Camera and your face photo</h2>
 <ul>
-  <li>The game asks for the camera only when you choose to take a selfie for your character.</li>
+  <li>The game asks for the camera only when you choose to take a selfie. You can also pick a picture from your gallery.</li>
   <li>The photo and the face points found in it are processed <b>on your device</b> and saved only in the game's private
-      storage on your device. They are never uploaded to us or to any third party.</li>
-  <li>You can retake or delete your face at any time in "My Faces". Uninstalling the game removes it completely.</li>
+      storage. They leave your device only in the cases described below.</li>
+  <li>You can retake or delete your face at any time in "My Faces". Uninstalling the game removes it from your device.</li>
 </ul>
 
-<h2>Playing with friends nearby (local network)</h2>
+<h2>Playing with friends nearby (Wi-Fi, hotspot or Bluetooth)</h2>
+<p>The phones connect to each other directly. Your player name and game moves travel between them, not through our relay
+server.</p>
+
+<h2>Playing with friends online</h2>
 <ul>
-  <li>"Play nearby" connects two phones directly over the same Wi-Fi or a phone hotspot. Only game moves travel between
-      the phones; nothing goes through the internet or our servers.</li>
-  <li>Your face is sent to your friend's phone <b>only if you turn on "Show my face to my friend"</b> (off by default).
-      It is kept in memory on their phone for that match only and is not saved.</li>
+  <li>Online rooms use our relay server, hosted by Cloudflare. Your player name, room code, game moves and technical
+      connection data pass through it to the phones in your room.</li>
+  <li>The connection between each phone and the relay is encrypted. It is <b>not</b> end-to-end encrypted: the relay
+      handles messages in memory to deliver them. Our relay does not save or log their contents.</li>
+  <li>The relay keeps short-lived technical data to run a room. If a guest disconnects, this includes a reconnection token
+      and seat number, so the guest can come back. Names, game moves and faces are not part of it.</li>
+  <li>An invite link contains the room code. Opening it loads a page from our relay.</li>
 </ul>
 
-<h2>Data we collect</h2>
-<p>None. The game works offline. It does not create accounts and does not send usage data, identifiers or crash reports
-to us. (Google Play may provide us aggregated install and crash statistics under Google's own policies.)</p>
+<h2>Sharing your face</h2>
+<ul>
+  <li>In nearby and online rooms, your face is sent to the other phones <b>only if you turn on "Show my face to my
+      friend"</b> (off by default). Online, it passes through our relay as described above.</li>
+  <li>We send a reduced copy of the photo (up to 320 pixels on its longest side) and the positions of the eyes and mouth,
+      used to place your face on your character. We do not use them to identify you.</li>
+  <li>The game keeps a friend's face in memory while it is needed for the room and does not save it as a face on their
+      phone. Other players can still take screenshots, or save or share game clips that show your face.</li>
+  <li>If you use SHARE, the clip goes to the app you choose. It may show players' faces, and that app's own privacy policy
+      applies.</li>
+</ul>
+
+<h2>Connection to the relay when the game starts</h2>
+<p>Each time the game starts, it contacts the relay once so online rooms open faster, even if you do not play online. This
+request contains no name, photo or game data. Like any internet connection, it lets Cloudflare and the relay receive your IP
+address. When you open or join a room, we also use the IP address to limit abuse. Our relay code does not save or log it, and
+we do not use it to find your location. Cloudflare handles connection data under its own
+<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+
+<h2>What we do not do</h2>
+<p>We do not create accounts, show ads, or use analytics or advertising SDKs. The game does not send us usage or crash
+reports. Google Play may give us install and crash statistics under Google's own policies.</p>
 
 <h2>Permissions</h2>
 <ul>
-  <li><b>Camera</b> — to take your selfie for your character (optional).</li>
-  <li><b>Network / Wi-Fi state / multicast</b> — only for "Play nearby" on your local network.</li>
+  <li><b>Camera</b> — to take your selfie (optional).</li>
+  <li><b>Internet and network / Wi-Fi state / multicast</b> — for online rooms and nearby play.</li>
+  <li><b>Bluetooth</b> — only for nearby play over Bluetooth.</li>
 </ul>
 
 <h2>Children</h2>
 <p>FACE WARS is not directed to children under 13.</p>
 
 <h2>Changes and contact</h2>
-<p>If a future version adds online features, this policy will be updated before release. Questions:
+<p>We will update this policy before releasing changes to how we handle data. Questions:
 <a href="mailto:ronel05032@gmail.com">ronel05032@gmail.com</a></p>
 </section>
 
 <section class="card" dir="rtl" lang="he">
 <h1>FACE WARS — מדיניות פרטיות</h1>
-<p class="muted">עודכן לאחרונה: 10 בנובמבר 2026 · האפליקציה: FACE WARS (com.facewars.game) · המפתח: RonDragon</p>
+<p class="muted">עודכן לאחרונה: 29 בנובמבר 2026 · האפליקציה: FACE WARS (com.facewars.game) · המפתח: RonDragon</p>
 
 <h2>בקצרה</h2>
-<p>תמונת הפנים שלך נשארת בטלפון שלך. אין לנו שרתים למשחק, איננו אוספים מידע אישי, אין במשחק כלי אנליטיקה או
-פרסומות, ואיננו מוכרים או משתפים מידע.</p>
+<p>תמונת הפנים שלך נשארת בטלפון, אלא אם בחרת לשתף אותה. שיתוף הפנים במשחק עם חברים כבוי כברירת מחדל. חדרי אונליין עוברים
+דרך שרת ממסר שלנו. השרת מעביר הודעות בין הטלפונים ולא שומר או מתעד את התוכן שלהן. אין חשבונות, אין אנליטיקה ואין
+פרסומות, ואנחנו לא מוכרים את המידע שלך.</p>
 
 <h2>המצלמה ותמונת הפנים</h2>
 <ul>
-  <li>המשחק מבקש גישה למצלמה רק כשבוחרים לצלם סלפי לדמות.</li>
-  <li>התמונה ונקודות הפנים מעובדות <b>על המכשיר בלבד</b> ונשמרות רק באחסון הפרטי של המשחק במכשיר. הן לעולם לא נשלחות
-      אלינו או לצד שלישי.</li>
-  <li>אפשר לצלם מחדש או למחוק את הפנים בכל רגע במסך "הפרצופים שלי". הסרת המשחק מוחקת הכול.</li>
+  <li>המשחק מבקש גישה למצלמה רק כשבוחרים לצלם סלפי. אפשר גם לבחור תמונה מהגלריה.</li>
+  <li>התמונה ונקודות הפנים מעובדות <b>על המכשיר</b> ונשמרות רק באחסון הפרטי של המשחק. הן יוצאות מהמכשיר רק במקרים
+      שמתוארים בהמשך.</li>
+  <li>אפשר לצלם מחדש או למחוק את הפנים בכל רגע במסך "הפרצופים שלי". הסרת המשחק מוחקת אותן מהמכשיר שלך.</li>
 </ul>
 
-<h2>משחק עם חברים קרובים (רשת מקומית)</h2>
+<h2>משחק עם חברים קרובים (Wi-Fi, נקודה חמה או Bluetooth)</h2>
+<p>הטלפונים מתחברים ישירות זה לזה. שם השחקן והמהלכים עוברים ביניהם, ולא דרך שרת הממסר שלנו.</p>
+
+<h2>משחק עם חברים באונליין</h2>
 <ul>
-  <li>"שחק עם חברים קרובים" מחבר שני טלפונים ישירות באותו Wi-Fi או בנקודה חמה. רק המהלכים במשחק עוברים בין הטלפונים,
-      ושום דבר לא עובר דרך האינטרנט או שרתים שלנו.</li>
-  <li>הפנים שלך נשלחות לטלפון של החבר <b>רק אם הפעלת "להראות את הפרצוף שלי לחבר"</b> (כבוי כברירת מחדל). הן נשמרות בזיכרון
-      בטלפון שלו למשך המשחק בלבד ולא נשמרות.</li>
+  <li>חדרי אונליין משתמשים בשרת ממסר שלנו, שפועל אצל Cloudflare. שם השחקן, קוד החדר, המהלכים ונתוני חיבור טכניים
+      עוברים דרכו לטלפונים שבחדר.</li>
+  <li>החיבור בין כל טלפון לשרת מוצפן, אבל הוא <b>לא</b> מוצפן מקצה לקצה. השרת מטפל בהודעות בזיכרון כדי להעביר אותן,
+      ולא שומר או מתעד את התוכן שלהן.</li>
+  <li>השרת שומר לזמן קצר נתונים טכניים שדרושים להפעלת החדר. אם אורח מתנתק, נשמרים גם אסימון חיבור ומספר המקום שלו,
+      כדי שיוכל לחזור. שמות, מהלכים ופנים לא נשמרים שם.</li>
+  <li>קישור הזמנה כולל את קוד החדר. פתיחת הקישור טוענת דף מהשרת שלנו.</li>
 </ul>
 
-<h2>מידע שאנחנו אוספים</h2>
-<p>אין. המשחק עובד ללא אינטרנט, לא יוצר חשבונות ולא שולח אלינו נתוני שימוש, מזהים או דוחות קריסה. (Google Play עשויה
-לספק לנו סטטיסטיקות מצטברות על התקנות וקריסות, לפי המדיניות של Google.)</p>
+<h2>שיתוף הפנים שלך</h2>
+<ul>
+  <li>בחדרים קרובים ובאונליין, הפנים נשלחות לטלפונים האחרים <b>רק אם הפעלת "להראות את הפרצוף שלי לחבר"</b> (כבוי
+      כברירת מחדל). באונליין הן עוברות דרך השרת, כפי שמתואר למעלה.</li>
+  <li>אנחנו שולחים עותק מוקטן של התמונה (עד 320 פיקסלים בצד הארוך) ואת מיקום העיניים והפה, כדי להתאים את הפנים לדמות.
+      אנחנו לא משתמשים בהם כדי לזהות אותך.</li>
+  <li>המשחק מחזיק את הפנים של חבר בזיכרון כל עוד הן נחוצות לחדר, ולא שומר אותן כפרצוף בטלפון שלו. שחקנים אחרים עדיין
+      יכולים לצלם מסך, או לשמור ולשתף סרטונים מהמשחק שבהם רואים את הפנים שלך.</li>
+  <li>כשמשתפים סרטון מהמשחק, הוא עובר לאפליקציה שבחרת. ייתכן שיופיעו בו פנים של שחקנים, וחלה עליו גם מדיניות
+      הפרטיות של אותה אפליקציה.</li>
+</ul>
+
+<h2>חיבור לשרת בפתיחת המשחק</h2>
+<p>בכל הפעלה המשחק פונה לשרת פעם אחת, כדי שחדרי אונליין ייפתחו מהר יותר, גם אם לא משחקים אונליין. הפנייה לא כוללת שם,
+תמונה או נתוני משחק. כמו בכל חיבור לאינטרנט, Cloudflare והשרת מקבלים את כתובת ה-IP שלך. כשפותחים חדר או מצטרפים לחדר,
+אנחנו משתמשים בה גם כדי למנוע שימוש לרעה. קוד השרת שלנו לא שומר או מתעד אותה, ואנחנו לא משתמשים בה כדי לאתר את המיקום
+שלך. Cloudflare מטפלת בנתוני החיבור לפי
+<a href="https://www.cloudflare.com/privacypolicy/">מדיניות הפרטיות שלה</a>.</p>
+
+<h2>מה אנחנו לא עושים</h2>
+<p>אין במשחק חשבונות, פרסומות או כלי אנליטיקה ופרסום, והוא לא שולח אלינו נתוני שימוש או דוחות קריסה. Google Play עשויה
+לספק לנו נתונים על התקנות וקריסות, לפי המדיניות של Google.</p>
 
 <h2>הרשאות</h2>
 <ul>
-  <li><b>מצלמה</b>: לצילום הסלפי לדמות (לא חובה).</li>
-  <li><b>רשת / מצב Wi-Fi / Multicast</b>: רק ל"משחק עם חברים קרובים" ברשת המקומית.</li>
+  <li><b>מצלמה</b>: לצילום סלפי (לא חובה).</li>
+  <li><b>אינטרנט ומצב רשת / Wi-Fi / Multicast</b>: לחדרי אונליין ולמשחק עם חברים קרובים.</li>
+  <li><b>Bluetooth</b>: רק למשחק עם חברים קרובים דרך Bluetooth.</li>
 </ul>
 
 <h2>ילדים</h2>
 <p>FACE WARS אינו מיועד לילדים מתחת לגיל 13.</p>
 
 <h2>שינויים ויצירת קשר</h2>
-<p>אם גרסה עתידית תוסיף אפשרויות אונליין, המדיניות תעודכן לפני ההפצה. שאלות:
+<p>נעדכן את המדיניות לפני שנשחרר שינויים בדרך שבה אנחנו מטפלים במידע. שאלות:
 <a href="mailto:ronel05032@gmail.com">ronel05032@gmail.com</a></p>
 </section>
 </main>
