@@ -21,7 +21,7 @@
 <main>
 <section class="card">
 <h1>FACE WARS — Privacy Policy</h1>
-<p class="muted">Last updated: 29 November 2026 · App: FACE WARS (com.facewars.game) · Developer: RonDragon</p>
+<p class="muted">Last updated: 2 December 2026 · App: FACE WARS (com.facewars.game) · Developer: RonDragon</p>
 
 <h2>The short version</h2>
 <p>Your face photo stays on your phone unless you choose to share it. Face sharing in multiplayer is off by default. Online
@@ -31,23 +31,26 @@ contents. There are no accounts, no analytics and no ads, and we never sell your
 <h2>Camera and your face photo</h2>
 <ul>
   <li>The game asks for the camera only when you choose to take a selfie. You can also pick a picture from your gallery.</li>
-  <li>The photo and the face points found in it are processed <b>on your device</b> and saved only in the game's private
-      storage. They leave your device only in the cases described below.</li>
+  <li>The photo is processed <b>on your device</b>. The photo and the positions of the eyes and mouth are saved in the game's
+      private storage. Other face points (up to 478) are used in memory to fit your face to the fighter and are not saved or
+      sent. The photo and the saved positions leave your device only in the cases described below, including Backups.</li>
   <li>You can retake or delete your face at any time in "My Faces". Uninstalling the game removes it from your device.</li>
 </ul>
 
 <h2>Playing with friends nearby (Wi-Fi, hotspot or Bluetooth)</h2>
-<p>The phones connect to each other directly. Your player name and game moves travel between them, not through our relay
-server.</p>
+<p>The phones connect to each other directly. Your player name, game moves, the look you chose and, if you share it, your face
+and random ID travel between them, not through our relay server. <b>The game does not encrypt nearby Wi-Fi play, and nearby
+Bluetooth play uses an insecure connection type.</b> Someone on the same network may be able to see this data, so use a network
+you trust, or keep face sharing off.</p>
 
 <h2>Playing with friends online</h2>
 <ul>
-  <li>Online rooms use our relay server, hosted by Cloudflare. Your player name, room code, game moves and technical
-      connection data pass through it to the phones in your room.</li>
+  <li>Online rooms use our relay server, hosted by Cloudflare. Your player name, room code, game moves, the look you
+      chose and technical connection data pass through it to the phones in your room.</li>
   <li>The connection between each phone and the relay is encrypted. It is <b>not</b> end-to-end encrypted: the relay
       handles messages in memory to deliver them. Our relay does not save or log their contents.</li>
   <li>The relay keeps short-lived technical data to run a room. If a guest disconnects, this includes a reconnection token
-      and seat number, so the guest can come back. Names, game moves and faces are not part of it.</li>
+      and seat number, so the guest can come back. Names, game moves, faces, looks and random IDs are not part of it.</li>
   <li>An invite link contains the room code. Opening it loads a page from our relay.</li>
 </ul>
 
@@ -55,13 +58,58 @@ server.</p>
 <ul>
   <li>In nearby and online rooms, your face is sent to the other phones <b>only if you turn on "Show my face to my
       friend"</b> (off by default). Online, it passes through our relay as described above.</li>
+  <li>Before the first face is sent, you must accept short sharing rules. Your phone remembers that you accepted them.</li>
+  <li><b>Sharing stays on for later rooms until you turn it off.</b> You can turn it off in a room at any time, but not during a
+      battle. This removes your face from the other phones in that room. It does not affect screenshots or clips that were
+      already made.</li>
+  <li>The game checks on each phone that a shared photo contains a face. To do this, it finds face points in the photo. The phone
+      that receives a photo does not save these points. The check does not identify anyone, and the result is not sent to us.</li>
   <li>We send a reduced copy of the photo (up to 320 pixels on its longest side) and the positions of the eyes and mouth,
       used to place your face on your character. We do not use them to identify you.</li>
   <li>The game keeps a friend's face in memory while it is needed for the room and does not save it as a face on their
       phone. Other players can still take screenshots, or save or share game clips that show your face.</li>
-  <li>If you use SHARE, the clip goes to the app you choose. It may show players' faces, and that app's own privacy policy
+  <li>If you use SHARE, the game saves a copy of the clip on your phone, outside the game, and sends it to the app you choose.
+      Uninstalling the game does not delete that copy. The clip may show players' faces, and that app's own privacy policy
       applies.</li>
 </ul>
+
+<h2>Random ID and blocking</h2>
+<ul>
+  <li>When you share your face for the first time, the game creates a random ID. It is sent only together with a face you share,
+      to the other phones in your room. Online, it passes through our relay, like your face. It is used only so that other
+      players can block you. It is not based on your face, your phone or an account.</li>
+  <li>If a player blocks you, your random ID is saved on their phone until they unblock everyone, delete the game's data, or the
+      list becomes too long. We do not receive their list. Your own ID stays on your phone until the game's data is deleted.
+      Phone backups may include the ID and the list.</li>
+</ul>
+
+<h2>The look you chose</h2>
+<p>In a room, the game also sends the look you chose: body, head shape (only if you have a selfie), accessories and voice
+(including the woman's or man's voice). <b>This happens even when face sharing is off.</b> It is used only to show your fighters on
+the other phones, and it contains no photo.</p>
+
+<h2>Backups</h2>
+<ul>
+  <li>From version 482203, we set the game to keep saved face photos out of Android cloud backups and transfers to another
+      Android phone. Other game data, such as choices and progress, may be included, depending on your phone's settings.</li>
+  <li>Earlier versions did not have this setting, so a backup or a transfer may already include face photos. A later backup
+      normally replaces the older one. We cannot see or delete your phone's backups.</li>
+</ul>
+
+<h2>Reports and contact</h2>
+<ul>
+  <li>REPORT and CONTACT US open a message in your own email app. You can read and change it before you decide to send it. We
+      receive your email address and what you send. Please do not send photos.</li>
+  <li>A report draft includes the other player's automatic name, the room code, if there is one, and the game version and system.
+      A contact draft includes the game version and system.</li>
+  <li>We use messages to answer you, handle reports and meet our legal duties. Our email provider receives them too. We delete
+      them within 90 days after we finish handling them, unless the law requires us to keep them longer.</li>
+</ul>
+
+<h2>Your choices</h2>
+<p>You can turn sharing off in the room, delete your face in "My Faces", or turn off camera access in your phone's settings.
+Deleting the game's data on your phone also deletes your random ID and block list from it. To ask about messages you sent us, or
+to have them deleted, write to the address below. We may need to keep some of them if the law says so.</p>
 
 <h2>Connection to the relay when the game starts</h2>
 <p>Each time the game starts, it contacts the relay once so online rooms open faster, even if you do not play online. This
@@ -91,7 +139,7 @@ reports. Google Play may give us install and crash statistics under Google's own
 
 <section class="card" dir="rtl" lang="he">
 <h1>FACE WARS — מדיניות פרטיות</h1>
-<p class="muted">עודכן לאחרונה: 29 בנובמבר 2026 · האפליקציה: FACE WARS (com.facewars.game) · המפתח: RonDragon</p>
+<p class="muted">עודכן לאחרונה: 2 בדצמבר 2026 · האפליקציה: FACE WARS (com.facewars.game) · המפתח: RonDragon</p>
 
 <h2>בקצרה</h2>
 <p>תמונת הפנים שלך נשארת בטלפון, אלא אם בחרת לשתף אותה. שיתוף הפנים במשחק עם חברים כבוי כברירת מחדל. חדרי אונליין עוברים
@@ -101,22 +149,25 @@ reports. Google Play may give us install and crash statistics under Google's own
 <h2>המצלמה ותמונת הפנים</h2>
 <ul>
   <li>המשחק מבקש גישה למצלמה רק כשבוחרים לצלם סלפי. אפשר גם לבחור תמונה מהגלריה.</li>
-  <li>התמונה ונקודות הפנים מעובדות <b>על המכשיר</b> ונשמרות רק באחסון הפרטי של המשחק. הן יוצאות מהמכשיר רק במקרים
-      שמתוארים בהמשך.</li>
+  <li>התמונה מעובדת <b>על המכשיר</b>. התמונה ומיקום העיניים והפה נשמרים באחסון הפרטי של המשחק. נקודות פנים נוספות (עד 478)
+      נמצאות רק בזיכרון, כדי להתאים את הפנים לדמות, ולא נשמרות או נשלחות. התמונה והמיקומים השמורים יוצאים מהמכשיר רק במקרים
+      שמתוארים בהמשך, כולל גיבויים.</li>
   <li>אפשר לצלם מחדש או למחוק את הפנים בכל רגע במסך "הפרצופים שלי". הסרת המשחק מוחקת אותן מהמכשיר שלך.</li>
 </ul>
 
 <h2>משחק עם חברים קרובים (Wi-Fi, נקודה חמה או Bluetooth)</h2>
-<p>הטלפונים מתחברים ישירות זה לזה. שם השחקן והמהלכים עוברים ביניהם, ולא דרך שרת הממסר שלנו.</p>
+<p>הטלפונים מתחברים ישירות זה לזה. שם השחקן, המהלכים, המראה שבחרת ואם שיתפת, גם הפנים והמזהה האקראי, עוברים ביניהם ולא
+דרך שרת הממסר שלנו. <b>המשחק לא מצפין משחק קרוב ב-Wi-Fi, ומשחק קרוב ב-Bluetooth משתמש בסוג חיבור לא מאובטח.</b> ייתכן שמישהו
+באותה רשת יוכל לראות את המידע, לכן כדאי להשתמש ברשת שסומכים עליה או להשאיר את שיתוף הפנים כבוי.</p>
 
 <h2>משחק עם חברים באונליין</h2>
 <ul>
-  <li>חדרי אונליין משתמשים בשרת ממסר שלנו, שפועל אצל Cloudflare. שם השחקן, קוד החדר, המהלכים ונתוני חיבור טכניים
-      עוברים דרכו לטלפונים שבחדר.</li>
+  <li>חדרי אונליין משתמשים בשרת ממסר שלנו, שפועל אצל Cloudflare. שם השחקן, קוד החדר, המהלכים, המראה שבחרת
+      ונתוני חיבור טכניים עוברים דרכו לטלפונים שבחדר.</li>
   <li>החיבור בין כל טלפון לשרת מוצפן, אבל הוא <b>לא</b> מוצפן מקצה לקצה. השרת מטפל בהודעות בזיכרון כדי להעביר אותן,
       ולא שומר או מתעד את התוכן שלהן.</li>
   <li>השרת שומר לזמן קצר נתונים טכניים שדרושים להפעלת החדר. אם אורח מתנתק, נשמרים גם אסימון חיבור ומספר המקום שלו,
-      כדי שיוכל לחזור. שמות, מהלכים ופנים לא נשמרים שם.</li>
+      כדי שיוכל לחזור. שמות, מהלכים, פנים, מראה ומזהים אקראיים לא נשמרים שם.</li>
   <li>קישור הזמנה כולל את קוד החדר. פתיחת הקישור טוענת דף מהשרת שלנו.</li>
 </ul>
 
@@ -124,13 +175,55 @@ reports. Google Play may give us install and crash statistics under Google's own
 <ul>
   <li>בחדרים קרובים ובאונליין, הפנים נשלחות לטלפונים האחרים <b>רק אם הפעלת "להראות את הפרצוף שלי לחבר"</b> (כבוי
       כברירת מחדל). באונליין הן עוברות דרך השרת, כפי שמתואר למעלה.</li>
+  <li>לפני שהפנים נשלחות בפעם הראשונה, צריך לאשר כללי שיתוף קצרים. הטלפון זוכר שאישרת אותם.</li>
+  <li><b>השיתוף נשאר פעיל גם בחדרים הבאים, עד שמכבים אותו.</b> אפשר לכבות אותו בחדר בכל רגע, אבל לא באמצע קרב. זה מסיר את
+      הפנים שלך מהטלפונים האחרים בחדר. זה לא משפיע על צילומי מסך או סרטונים שכבר נוצרו.</li>
+  <li>המשחק בודק בכל טלפון שיש פנים בתמונה ששותפה. לשם כך הוא מזהה נקודות פנים בתמונה. הטלפון שמקבל תמונה לא שומר את
+      הנקודות האלה. הבדיקה לא מזהה אף אחד, והתוצאה לא נשלחת אלינו.</li>
   <li>אנחנו שולחים עותק מוקטן של התמונה (עד 320 פיקסלים בצד הארוך) ואת מיקום העיניים והפה, כדי להתאים את הפנים לדמות.
       אנחנו לא משתמשים בהם כדי לזהות אותך.</li>
   <li>המשחק מחזיק את הפנים של חבר בזיכרון כל עוד הן נחוצות לחדר, ולא שומר אותן כפרצוף בטלפון שלו. שחקנים אחרים עדיין
       יכולים לצלם מסך, או לשמור ולשתף סרטונים מהמשחק שבהם רואים את הפנים שלך.</li>
-  <li>כשמשתפים סרטון מהמשחק, הוא עובר לאפליקציה שבחרת. ייתכן שיופיעו בו פנים של שחקנים, וחלה עליו גם מדיניות
-      הפרטיות של אותה אפליקציה.</li>
+  <li>כשמשתפים סרטון בכפתור השיתוף, המשחק שומר עותק שלו בטלפון, מחוץ למשחק, ומעביר אותו לאפליקציה שבחרת. הסרת המשחק לא
+      מוחקת את העותק. ייתכן שיופיעו בסרטון פנים של שחקנים, וחלה עליו גם מדיניות הפרטיות של אותה אפליקציה.</li>
 </ul>
+
+<h2>מזהה אקראי וחסימה</h2>
+<ul>
+  <li>כשמשתפים פנים בפעם הראשונה, המשחק יוצר מזהה אקראי. הוא נשלח רק יחד עם פנים ששיתפת, לטלפונים האחרים בחדר. באונליין הוא
+      עובר דרך השרת, כמו הפנים. הוא משמש רק כדי ששחקנים אחרים יוכלו לחסום אותך. הוא לא מבוסס על הפנים, על הטלפון או על
+      חשבון.</li>
+  <li>אם שחקן חוסם אותך, המזהה שלך נשמר בטלפון שלו עד שהוא מבטל את כל החסימות, מוחק את נתוני המשחק, או שהרשימה ארוכה מדי.
+      אנחנו לא מקבלים את הרשימה. המזהה שלך נשאר בטלפון שלך עד שנתוני המשחק נמחקים. גיבויים של הטלפון יכולים לכלול את המזהה
+      ואת הרשימה.</li>
+</ul>
+
+<h2>המראה שבחרת</h2>
+<p>בחדר, המשחק שולח גם את המראה שבחרת: גוף, צורת ראש (רק אם יש לך סלפי), אביזרים וקול, כולל אם זה קול של אישה או גבר.
+<b>זה קורה גם כששיתוף הפנים כבוי.</b> המידע משמש רק כדי להציג את הלוחמים שלך בטלפונים האחרים, ואין בו תמונה.</p>
+
+<h2>גיבויים</h2>
+<ul>
+  <li>מגרסה 482203, הגדרנו את המשחק כך שתמונות הפנים השמורות לא ייכללו בגיבויים בענן של Android ובהעברות לטלפון Android אחר.
+      נתוני משחק אחרים, כמו בחירות והתקדמות, יכולים להיכלל בהם, לפי הגדרות הטלפון.</li>
+  <li>בגרסאות קודמות לא הייתה הגדרה כזו, ולכן ייתכן שגיבוי או העברה כבר כוללים תמונות פנים. בדרך כלל, גיבוי חדש מחליף את
+      הקודם. אנחנו לא יכולים לראות או למחוק את הגיבויים של הטלפון שלך.</li>
+</ul>
+
+<h2>דיווחים ויצירת קשר</h2>
+<ul>
+  <li>הכפתורים "דיווח" ו"יצירת קשר" פותחים הודעה באפליקציית האימייל שלך. אפשר לקרוא ולשנות אותה לפני שמחליטים אם לשלוח. אנחנו
+      מקבלים את כתובת האימייל שלך ואת מה ששלחת. נא לא לשלוח תמונות.</li>
+  <li>טיוטת דיווח כוללת את השם האוטומטי של השחקן האחר, את קוד החדר אם יש, ואת גרסת המשחק והמערכת. טיוטת פנייה כוללת את גרסת
+      המשחק והמערכת.</li>
+  <li>אנחנו משתמשים בהודעות כדי לענות לך, לטפל בדיווחים ולעמוד בחובות שלנו לפי החוק. גם ספק האימייל שלנו מקבל אותן. אנחנו
+      מוחקים אותן תוך 90 יום מסיום הטיפול, אלא אם החוק מחייב אותנו לשמור אותן יותר זמן.</li>
+</ul>
+
+<h2>הבחירות שלך</h2>
+<p>אפשר לכבות את השיתוף בחדר, למחוק את הפנים במסך "הפרצופים שלי", או לבטל את הגישה למצלמה בהגדרות הטלפון. מחיקת נתוני המשחק
+בטלפון מוחקת ממנו גם את המזהה האקראי ואת רשימת החסומים. כדי לשאול על הודעות ששלחת לנו או לבקש למחוק אותן, אפשר לכתוב לכתובת
+שבהמשך. ייתכן שנצטרך לשמור חלק מהן אם החוק דורש זאת.</p>
 
 <h2>חיבור לשרת בפתיחת המשחק</h2>
 <p>בכל הפעלה המשחק פונה לשרת פעם אחת, כדי שחדרי אונליין ייפתחו מהר יותר, גם אם לא משחקים אונליין. הפנייה לא כוללת שם,
